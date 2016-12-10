@@ -30,12 +30,12 @@ if(!validation.isValid()){
    System.out.println(validation.getError());
 }
 ````````` 
-Sample 1: How to validates letters.
+Sample 1: How to validate letters.
 ```java
 StringValidation validation=Validator.decorate(Regex.letters());
 // valid input
 validation.setInput("helloworld");
-// since the input is valid, there is not error at all
+// since the input is valid, there is no error at all
 if(!validation.isValid()){
    System.out.println(validation.getError());
 }
@@ -51,7 +51,7 @@ if(!validation.isValid()){
    System.out.println(validation.getError());
 }
 ```
-the Output of sample 2:
+The output of sample 2:
 ```java
 input cannot contain numbers
 input cannot contain white spaces
